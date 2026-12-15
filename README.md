@@ -1,7 +1,7 @@
 
 <!-- README.md is generated from README.Rmd. Please edit that file -->
 
-# nycxwalks <img src="man/figures/nycxwalks.png" align="right" width="360" alt="nycxwalks package hex logo">
+# nycxwalks <img src="man/figures/nycxwalks.png" align="right" width="224" alt="nycxwalks package hex logo">
 
 <!-- badges: start -->
 
